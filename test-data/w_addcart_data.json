@@ -1,0 +1,108 @@
+{
+  "testcases": {
+    "CART_TC01": {
+      "account_id": "10",
+      "product_id": "29",
+      "quantity": "2",
+      "action": "add",
+      "kq_mong_doi": "Thêm thành công, quantity=2",
+      "expected": "PASS"
+    },
+    "CART_TC02": {
+      "account_id": "10",
+      "product_id": "29",
+      "quantity": "3",
+      "action": "add_again",
+      "kq_mong_doi": "Quantity cộng dồn thành 5",
+      "expected": "PASS"
+    },
+    "CART_TC03": {
+      "account_id": "10",
+      "product_id": "29",
+      "quantity": "1",
+      "action": "add_multi",
+      "kq_mong_doi": "Tổng quantity = 3",
+      "expected": "PASS"
+    },
+    "CART_TC04": {
+      "account_id": "",
+      "product_id": "29",
+      "quantity": "2",
+      "action": "add",
+      "kq_mong_doi": "Không thêm được",
+      "expected": "FAIL"
+    },
+    "CART_TC05": {
+      "account_id": "10",
+      "product_id": "999",
+      "quantity": "1",
+      "action": "add",
+      "kq_mong_doi": "SP không tồn tại",
+      "expected": "FAIL"
+    },
+    "CART_TC06": {
+      "account_id": "10",
+      "product_id": "29",
+      "quantity": "1",
+      "action": "add",
+      "kq_mong_doi": "Tồn kho không đủ",
+      "expected": "FAIL"
+    },
+    "CART_TC07": {
+      "account_id": "10",
+      "product_id": "29",
+      "quantity": "0",
+      "action": "add",
+      "kq_mong_doi": "Số lượng không hợp lệ",
+      "expected": "FAIL"
+    },
+    "CART_TC08": {
+      "account_id": "10",
+      "product_id": "29",
+      "quantity": "-5",
+      "action": "add",
+      "kq_mong_doi": "Số lượng không hợp lệ",
+      "expected": "FAIL"
+    },
+    "CART_TC09": {
+      "account_id": "10",
+      "product_id": "29",
+      "quantity": "0",
+      "action": "remove",
+      "kq_mong_doi": "Xóa thành công",
+      "expected": "PASS"
+    },
+    "CART_TC10": {
+      "account_id": "10",
+      "product_id": "",
+      "quantity": "0",
+      "action": "total",
+      "kq_mong_doi": "Tổng = 0",
+      "expected": "PASS"
+    },
+    "CART_TC11": {
+      "account_id": "10",
+      "product_id": "29",
+      "quantity": "1",
+      "action": "toggle",
+      "kq_mong_doi": "Toggle thành công",
+      "expected": "PASS"
+    },
+    "CART_TC12": {
+      "account_id": "10",
+      "product_id": "",
+      "quantity": "0",
+      "action": "clear",
+      "kq_mong_doi": "Giỏ hàng rỗng",
+      "expected": "PASS"
+    },
+    "CART_TC13": {
+      "account_id": "11",
+      "product_id": "29",
+      "quantity": "1",
+      "action": "add",
+      "kq_mong_doi": "Lỗi: \"tài khoản bị chặn\"",
+      "expected": "FAIL"
+    }
+  }
+}

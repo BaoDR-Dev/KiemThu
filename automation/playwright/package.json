@@ -1,0 +1,14 @@
+{
+  "name": "playwright-login-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "pretest": "node global-setup.js",
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "exceljs": "^4.4.0"
+  }
+}

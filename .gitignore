@@ -1,0 +1,36 @@
+# ── Node modules (tất cả tool) ──────────────────────────────────────────────
+node_modules/
+automation/playwright/node_modules/
+automation/cypress/node_modules/
+automation/testcafe/node_modules/
+
+# ── PHP vendor ───────────────────────────────────────────────────────────────
+WEBBANHANG/vendor/
+vendor/
+
+# ── Python cache ─────────────────────────────────────────────────────────────
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+
+# ── Playwright cache & report ────────────────────────────────────────────────
+automation/playwright/.tc_cache.json
+automation/playwright/.reg_cache.json
+automation/playwright/.cart_cache.json
+automation/playwright/.cp_cache.json
+automation/playwright/test-results/
+automation/playwright/playwright-report/
+automation/playwright/results.json
+
+# ── PHPUnit coverage ─────────────────────────────────────────────────────────
+WEBBANHANG/coverage/
+WEBBANHANG/.phpunit.result.cache
+
+# ── Cypress cache ────────────────────────────────────────────────────────────
+automation/cypress/cypress/screenshots/
+automation/cypress/cypress/videos/
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+*.crdownload
+Unconfirmed*.crdownload

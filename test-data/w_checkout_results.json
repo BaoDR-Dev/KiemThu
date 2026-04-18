@@ -1,0 +1,62 @@
+{
+    "CHK_TC01": {
+        "actual": "Tao don thanh cong, order_id=1, ship=150,000d",
+        "status": "PASS"
+    },
+    "CHK_TC02": {
+        "actual": "Tao don thanh cong, order_id=1, ship=0d",
+        "status": "PASS"
+    },
+    "CHK_TC03": {
+        "actual": "Gio hang trong hoac khong hop le",
+        "status": "PASS"
+    },
+    "CHK_TC04": {
+        "actual": "Thieu dia chi",
+        "status": "PASS"
+    },
+    "CHK_TC05": {
+        "actual": "Thieu so dien thoai",
+        "status": "PASS"
+    },
+    "CHK_TC06": {
+        "actual": "Tao don thanh cong, order_id=1, ship=150,000d",
+        "status": "PASS"
+    },
+    "CHK_TC07": {
+        "actual": "Tao don thanh cong, order_id=1, ship=150,000d",
+        "status": "PASS"
+    },
+    "CHK_TC08": {
+        "actual": "Phuong thuc 'bitcoin' khong hop le",
+        "status": "PASS"
+    },
+    "CHK_TC09": {
+        "actual": "Tao don thanh cong, order_id=1, ship=150,000d",
+        "status": "PASS"
+    },
+    "CHK_TC10": {
+        "actual": "Tao don thanh cong, order_id=1, ship=150,000d",
+        "status": "PASS"
+    },
+    "BUG_CHK01": {
+        "actual": "Co goi decreaseProductQuantity()",
+        "status": "PASS"
+    },
+    "BUG_CHK02": {
+        "actual": "Co xoa cartItems sau order",
+        "status": "PASS"
+    },
+    "BUG_CHK03": {
+        "actual": "KHONG validate dinh dang SDT (bug)",
+        "status": "FAIL"
+    },
+    "BUG_CHK04": {
+        "actual": "KHONG check is_active - TK bi khoa van checkout (bug)",
+        "status": "FAIL"
+    },
+    "BUG_CHK05": {
+        "actual": "KHONG validate do dai dia chi - nhan 1 ky tu (bug)",
+        "status": "FAIL"
+    }
+}

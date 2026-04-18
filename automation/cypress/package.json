@@ -1,0 +1,12 @@
+{
+  "name": "cypress-login-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx cypress run",
+    "test:open": "npx cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.10.0",
+    "exceljs": "^4.4.0"
+  }
+}

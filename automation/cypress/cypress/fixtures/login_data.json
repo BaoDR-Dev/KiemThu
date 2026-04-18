@@ -1,0 +1,10 @@
+{
+  "validUser":      { "email": "user@gmail.com",        "password": "User@123" },
+  "adminUser":      { "email": "admin@gmail.com",       "password": "Admin@123" },
+  "wrongPassword":  { "email": "user@gmail.com",        "password": "WrongPass@999" },
+  "notExistEmail":  { "email": "notexist@gmail.com",    "password": "Password@123" },
+  "disabledUser":   { "email": "disabled@gmail.com",    "password": "Disabled@123" },
+  "unverifiedUser": { "email": "unverified@gmail.com",  "password": "Unverified@123" },
+  "sqlInjection":   { "email": "' OR '1'='1",           "password": "anything" },
+  "xssEmail":       { "email": "<script>alert(1)</script>@test.com", "password": "Password@123" }
+}

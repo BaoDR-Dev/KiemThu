@@ -1,0 +1,12 @@
+{
+  "name": "testcafe-login-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx testcafe chrome tests/login.test.js",
+    "test:headless": "npx testcafe chrome:headless tests/login.test.js"
+  },
+  "devDependencies": {
+    "testcafe": "^3.5.0",
+    "exceljs": "^4.4.0"
+  }
+}

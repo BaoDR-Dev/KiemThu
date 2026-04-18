@@ -1,0 +1,108 @@
+{
+  "testcases": {
+    "TC01": {
+      "method": "POST",
+      "email": "volegiabao04082004@gmail.com",
+      "password": "BaoBao@123",
+      "kq_mong_doi": "Đăng nhập thành công, redirect đến /product/home, session lưu account_id/email/role",
+      "expected": "PASS"
+    },
+    "TC02": {
+      "method": "POST",
+      "email": "admin@admin.com",
+      "password": "5555555",
+      "kq_mong_doi": "Đăng nhập thành công, redirect đến /admin/dashboard",
+      "expected": "PASS"
+    },
+    "TC03": {
+      "method": "POST",
+      "email": "user34234@gmail.com",
+      "password": "123456",
+      "kq_mong_doi": "Thông báo lỗi: \"Không tìm thấy tài khoản!\" Ở lại trang đăng nhập",
+      "expected": "FAIL"
+    },
+    "TC04": {
+      "method": "POST",
+      "email": "user@gmail.com",
+      "password": "123",
+      "kq_mong_doi": "Thông báo lỗi: \"Tài khoản của bạn đã bị vô hiệu hóa!\"",
+      "expected": "FAIL"
+    },
+    "TC05": {
+      "method": "POST",
+      "email": "nguyenvana1@example.com",
+      "password": "BaoBao@123",
+      "kq_mong_doi": "Thông báo lỗi: \"Tài khoản chưa được kích hoạt. Vui lòng kiểm tra email xác thực!\"",
+      "expected": "FAIL"
+    },
+    "TC06": {
+      "method": "POST",
+      "email": "tranthib@example.com",
+      "password": "123456",
+      "kq_mong_doi": "Thông báo lỗi: \"Mật khẩu không đúng!\" Ở lại trang đăng nhập",
+      "expected": "FAIL"
+    },
+    "TC07": {
+      "method": "POST",
+      "email": "",
+      "password": "",
+      "kq_mong_doi": "Thông báo lỗi: \"Vui lòng nhập đủ thông tin!\" Ở lại trang đăng nhập",
+      "expected": "FAIL"
+    },
+    "TC08": {
+      "method": "POST",
+      "email": "tranthib@example.com",
+      "password": "",
+      "kq_mong_doi": "Thông báo lỗi: \"Vui lòng nhập đủ thông tin!\" Ở lại trang đăng nhập",
+      "expected": "FAIL"
+    },
+    "TC09": {
+      "method": "GET",
+      "email": "volegiabao04082004@gmail.com",
+      "password": "BaoBao@123",
+      "kq_mong_doi": "Thông báo lỗi: \"Sai phương thức đăng nhập\"",
+      "expected": "FAIL"
+    },
+    "TC10": {
+      "method": "POST",
+      "email": "test@gmail.com",
+      "password": "newpass123",
+      "kq_mong_doi": "Hệ thống kiểm tra is_active đúng 1 lần",
+      "expected": "PASS"
+    },
+    "TC11": {
+      "method": "POST",
+      "email": "volegiabao04082004@gmail.com",
+      "password": "BaoBao@123",
+      "kq_mong_doi": "Redirect đúng không có xử lý thừa",
+      "expected": "FAIL"
+    },
+    "TC12": {
+      "method": "POST",
+      "email": "volegiabao04082004@gmail.com",
+      "password": "BaoBao@123",
+      "kq_mong_doi": "Session cũ bị clear trước khi tạo mới",
+      "expected": "PASS"
+    }
+  },
+  "seeds": {
+    "volegiabao04082004@gmail.com": {
+      "password": "BaoBao@123",
+      "role": "user",
+      "is_active": 1,
+      "is_verified": 1
+    },
+    "admin@admin.com": {
+      "password": "5555555",
+      "role": "admin",
+      "is_active": 1,
+      "is_verified": 1
+    },
+    "test@gmail.com": {
+      "password": "newpass123",
+      "role": "user",
+      "is_active": 1,
+      "is_verified": 1
+    }
+  }
+}

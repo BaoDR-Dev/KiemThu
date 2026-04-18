@@ -1,0 +1,62 @@
+{
+    "TC01": {
+        "actual": "Đăng nhập thành công → \/product\/home",
+        "status": "PASS"
+    },
+    "TC02": {
+        "actual": "Đăng nhập thành công → \/admin\/dashboard",
+        "status": "PASS"
+    },
+    "TC03": {
+        "actual": "Không tìm thấy tài khoản!",
+        "status": "PASS"
+    },
+    "TC04": {
+        "actual": "Không tìm thấy tài khoản!",
+        "status": "PASS"
+    },
+    "TC05": {
+        "actual": "Không tìm thấy tài khoản!",
+        "status": "PASS"
+    },
+    "TC06": {
+        "actual": "Không tìm thấy tài khoản!",
+        "status": "PASS"
+    },
+    "TC07": {
+        "actual": "Email trống",
+        "status": "PASS"
+    },
+    "TC08": {
+        "actual": "Password trống",
+        "status": "PASS"
+    },
+    "TC09": {
+        "actual": "Request method GET không được xử lý",
+        "status": "PASS"
+    },
+    "TC10": {
+        "actual": "Đăng nhập thành công → \/product\/home",
+        "status": "PASS"
+    },
+    "TC11": {
+        "actual": "Đăng nhập thành công → \/product\/home",
+        "status": "FAIL"
+    },
+    "TC12": {
+        "actual": "Đăng nhập thành công → \/product\/home",
+        "status": "PASS"
+    },
+    "BUG_TC01": {
+        "actual": "is_active != 1 xuất hiện 2 lần trong controller",
+        "status": "FAIL"
+    },
+    "BUG_TC02": {
+        "actual": "header(Location:) được gọi 7 lần trong checkLogin",
+        "status": "FAIL"
+    },
+    "BUG_TC03": {
+        "actual": "session_regenerate_id: không có | session_destroy: không có",
+        "status": "FAIL"
+    }
+}

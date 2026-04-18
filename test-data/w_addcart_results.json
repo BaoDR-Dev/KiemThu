@@ -1,0 +1,58 @@
+{
+    "CART_TC01": {
+        "actual": "Thêm thành công, quantity=2",
+        "status": "PASS"
+    },
+    "CART_TC02": {
+        "actual": "Quantity cộng dồn thành 5",
+        "status": "PASS"
+    },
+    "CART_TC03": {
+        "actual": "Tổng quantity = 3",
+        "status": "PASS"
+    },
+    "CART_TC04": {
+        "actual": "Không thêm được vì chưa đăng nhập (account_id null)",
+        "status": "PASS"
+    },
+    "CART_TC05": {
+        "actual": "SP id=999 không tồn tại",
+        "status": "PASS"
+    },
+    "CART_TC06": {
+        "actual": "Thêm thành công, quantity=1",
+        "status": "FAIL"
+    },
+    "CART_TC07": {
+        "actual": "Số lượng 0 không hợp lệ",
+        "status": "PASS"
+    },
+    "CART_TC08": {
+        "actual": "Số lượng -5 không hợp lệ",
+        "status": "PASS"
+    },
+    "CART_TC09": {
+        "actual": "Xóa thành công",
+        "status": "PASS"
+    },
+    "CART_TC10": {
+        "actual": "Tổng = 0",
+        "status": "PASS"
+    },
+    "CART_TC11": {
+        "actual": "Toggle thành công (toggle=0)",
+        "status": "PASS"
+    },
+    "BUG_CART01": {
+        "actual": "CartController KHÔNG check is_active → tài khoản bị khóa vẫn add được (bug)",
+        "status": "FAIL"
+    },
+    "CART_TC12": {
+        "actual": "Giỏ hàng rỗng sau khi clear",
+        "status": "PASS"
+    },
+    "CART_TC13": {
+        "actual": "Thêm thành công, quantity=1 (bug: tài khoản bị khóa vẫn add được)",
+        "status": "FAIL"
+    }
+}

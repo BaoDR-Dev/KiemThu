@@ -1,0 +1,192 @@
+{
+  "testcases": {
+    "DK_TC01": {
+      "method": "POST",
+      "fullname": "Nguyễn Văn A",
+      "email": "test11@gmail.com",
+      "password": "abc123",
+      "confirm": "abc123",
+      "phone": "0123456789",
+      "dob": "01/01/2000",
+      "address": "Hồ Chí Minh",
+      "kq_mong_doi": "Đăng ký thành công.",
+      "expected": "PASS"
+    },
+    "DK_TC02": {
+      "method": "POST",
+      "fullname": "Nguyễn Văn A",
+      "email": "testgmail.com",
+      "password": "abc123",
+      "confirm": "abc123",
+      "phone": "0123456789",
+      "dob": "01/01/2000",
+      "address": "",
+      "kq_mong_doi": "Hệ thống báo lỗi email không hợp lệ (sai định dạng).",
+      "expected": "FAIL"
+    },
+    "DK_TC03": {
+      "method": "POST",
+      "fullname": "Nguyễn Văn B",
+      "email": "existing@gmail.com",
+      "password": "abc123",
+      "confirm": "abc123",
+      "phone": "",
+      "dob": "",
+      "address": "",
+      "kq_mong_doi": "Hệ thống báo lỗi: \"Email này đã được sử dụng\".",
+      "expected": "FAIL"
+    },
+    "DK_TC04": {
+      "method": "POST",
+      "fullname": "",
+      "email": "new@gmail.com",
+      "password": "abc123",
+      "confirm": "abc123",
+      "phone": "0909123456",
+      "dob": "",
+      "address": "",
+      "kq_mong_doi": "Hệ thống báo lỗi: \"Họ tên không được để trống\".",
+      "expected": "FAIL"
+    },
+    "DK_TC05": {
+      "method": "POST",
+      "fullname": "Test User",
+      "email": "new@gmail.com",
+      "password": "",
+      "confirm": "",
+      "phone": "",
+      "dob": "",
+      "address": "",
+      "kq_mong_doi": "Hệ thống báo lỗi: \"Mật khẩu không được để trống\".",
+      "expected": "FAIL"
+    },
+    "DK_TC06": {
+      "method": "POST",
+      "fullname": "Test User",
+      "email": "new@gmail.com",
+      "password": "abc123",
+      "confirm": "abc456",
+      "phone": "",
+      "dob": "",
+      "address": "",
+      "kq_mong_doi": "Hệ thống báo lỗi: \"Mật khẩu xác nhận không khớp\".",
+      "expected": "FAIL"
+    },
+    "DK_TC07": {
+      "method": "POST",
+      "fullname": "Test User",
+      "email": "new@gmail.com",
+      "password": "abc12",
+      "confirm": "abc12",
+      "phone": "",
+      "dob": "",
+      "address": "",
+      "kq_mong_doi": "Hệ thống báo lỗi: \"Mật khẩu phải từ 6 ký tự trở lên\".",
+      "expected": "FAIL"
+    },
+    "DK_TC10": {
+      "method": "POST",
+      "fullname": "Nguyễn Văn A",
+      "email": "new3@gmail.com",
+      "password": "abc123",
+      "confirm": "abc123",
+      "phone": "123awdd45",
+      "dob": "",
+      "address": "",
+      "kq_mong_doi": "Hệ thống báo lỗi: \"Số điện thoại không hợp lệ\".",
+      "expected": "FAIL"
+    },
+    "DK_TC11": {
+      "method": "POST",
+      "fullname": "Nguyễn Văn C",
+      "email": "",
+      "password": "abc123",
+      "confirm": "abc123",
+      "phone": "",
+      "dob": "",
+      "address": "",
+      "kq_mong_doi": "Hệ thống báo lỗi: \"Thiếu mail\".",
+      "expected": "FAIL"
+    },
+    "DK_TC12": {
+      "method": "POST",
+      "fullname": "Nguyễn Văn D",
+      "email": "new4@gmail.com",
+      "password": "abc123",
+      "confirm": "abc123",
+      "phone": "0123456789",
+      "dob": "01/01/2000",
+      "address": "Đà Nẵng",
+      "kq_mong_doi": "Đăng ký thành công.",
+      "expected": "PASS"
+    },
+    "DK_TC13": {
+      "method": "POST",
+      "fullname": "Nguyễn Văn E",
+      "email": "err@gmail.com",
+      "password": "abc123",
+      "confirm": "abc123",
+      "phone": "",
+      "dob": "",
+      "address": "",
+      "kq_mong_doi": "Hệ thống báo lỗi: \"lỗi hệ thống\".",
+      "expected": "FAIL"
+    },
+    "DK_TC14": {
+      "method": "POST",
+      "fullname": "Nguyễn Văn F",
+      "email": "view@gmail.com",
+      "password": "abc123",
+      "confirm": "abc123",
+      "phone": "",
+      "dob": "",
+      "address": "",
+      "kq_mong_doi": "Hệ thống báo lỗi: \"sai đường dẫn\".",
+      "expected": "FAIL"
+    },
+    "DK_TC15": {
+      "method": "GET",
+      "fullname": "Nguyễn Văn G",
+      "email": "method@gmail.com",
+      "password": "abc123",
+      "confirm": "abc123",
+      "phone": "",
+      "dob": "",
+      "address": "",
+      "kq_mong_doi": "Nhánh if($_SERVER) (False)",
+      "expected": "FAIL"
+    },
+    "DK_TC16": {
+      "method": "POST",
+      "fullname": "Test",
+      "email": "bug@test.com",
+      "password": "abc123",
+      "confirm": "xyz999",
+      "phone": "",
+      "dob": "",
+      "address": "",
+      "kq_mong_doi": "Controller phải kiểm tra confirmPassword",
+      "expected": "PASS"
+    },
+    "DK_TC17": {
+      "method": "POST",
+      "fullname": "Test",
+      "email": "bug2@test.com",
+      "password": "abc123",
+      "confirm": "abc123",
+      "phone": "",
+      "dob": "",
+      "address": "",
+      "kq_mong_doi": "Không được auto-verify sau save",
+      "expected": "FAIL"
+    }
+  },
+  "seeds": {
+    "existing@gmail.com": {
+      "password": "abc123",
+      "role": "user",
+      "is_active": 1,
+      "is_verified": 1
+    }
+  }
+}

@@ -1,0 +1,27 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.3, pytest-9.0.3, pluggy-1.6.0 -- C:\Users\bao\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.3', 'Platform': 'Windows-11-10.0.26200-SP0', 'Packages': {'pytest': '9.0.3', 'pluggy': '1.6.0'}, 'Plugins': {'anyio': '4.13.0', 'json-report': '1.5.0', 'metadata': '3.1.1'}}
+rootdir: C:\laragon\www\KiemThu\automation\selennium
+configfile: pytest.ini
+plugins: anyio-4.13.0, json-report-1.5.0, metadata-3.1.1
+collecting ... collected 1 item
+
+tests/test_login.py::test_login[TC01] PASSED
+
+============================== warnings summary ===============================
+..\..\..\..\..\Users\bao\AppData\Local\Programs\Python\Python313\Lib\site-packages\openpyxl\packaging\core.py:99
+..\..\..\..\..\Users\bao\AppData\Local\Programs\Python\Python313\Lib\site-packages\openpyxl\packaging\core.py:99
+..\..\..\..\..\Users\bao\AppData\Local\Programs\Python\Python313\Lib\site-packages\openpyxl\packaging\core.py:99
+..\..\..\..\..\Users\bao\AppData\Local\Programs\Python\Python313\Lib\site-packages\openpyxl\packaging\core.py:99
+tests/test_login.py::test_login[TC01]
+tests/test_login.py::test_login[TC01]
+  C:\Users\bao\AppData\Local\Programs\Python\Python313\Lib\site-packages\openpyxl\packaging\core.py:99: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    now = datetime.datetime.utcnow()
+
+tests/test_login.py::test_login[TC01]
+  C:\Users\bao\AppData\Local\Programs\Python\Python313\Lib\site-packages\openpyxl\writer\excel.py:292: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    workbook.properties.modified = datetime.datetime.utcnow()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 1 passed, 7 warnings in 17.18s ========================

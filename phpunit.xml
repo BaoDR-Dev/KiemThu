@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    PHPUnit Configuration – WEBBANHANG White-box Testing
+    =====================================================
+    Chạy toàn bộ test:
+        php -d xdebug.mode=coverage vendor/bin/phpunit
+
+    Chạy + xuất Coverage HTML (cần Xdebug):
+        php -d xdebug.mode=coverage vendor/bin/phpunit \
+            --coverage-html coverage/html \
+            --coverage-clover coverage/clover.xml
+
+    Chạy test đơn lẻ:
+        vendor/bin/phpunit --filter TC_LOGIN_01
+-->
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/10.5/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         cacheResultFile=".phpunit.result.cache"
+         colors="true"
+         stopOnFailure="false">
+
+    <!-- ── Thư mục chứa test ── -->
+    <testsuites>
+        <testsuite name="WhiteBox Tests – WEBBANHANG">
+            <file>tests/AccountControllerTest.php</file>
+        </testsuite>
+    </testsuites>
+
+    <!-- ── Source cần đo Coverage ── -->
+    <source>
+        <include>
+            <directory>app/models</directory>
+            <directory>app/controllers</directory>
+        </include>
+        <exclude>
+            <directory>app/views</directory>
+            <directory>app/helpers</directory>
+            <directory>vendor</directory>
+        </exclude>
+    </source>
+
+    <!-- ── Báo cáo Coverage ── -->
+    <coverage>
+        <report>
+            <html outputDirectory="coverage/html"
+                  lowUpperBound="50"
+                  highLowerBound="90"/>
+            <clover outputFile="coverage/clover.xml"/>
+            <text outputFile="coverage/coverage.txt"
+                  showUncoveredFiles="true"/>
+        </report>
+    </coverage>
+
+    <!-- ── PHP settings ── -->
+    <php>
+        <ini name="error_reporting" value="-1"/>
+        <ini name="display_errors"  value="1"/>
+        <env name="BASE_URL"        value=""/>
+    </php>
+</phpunit>

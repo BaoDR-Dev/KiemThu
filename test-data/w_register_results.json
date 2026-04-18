@@ -1,0 +1,70 @@
+{
+    "DK_TC01": {
+        "actual": "Đăng ký thành công, chuyển đến trang xác thực OTP",
+        "status": "PASS"
+    },
+    "DK_TC02": {
+        "actual": "Email không hợp lệ (sai định dạng)",
+        "status": "PASS"
+    },
+    "DK_TC03": {
+        "actual": "Email này đã được sử dụng",
+        "status": "PASS"
+    },
+    "DK_TC04": {
+        "actual": "Họ tên không được để trống",
+        "status": "PASS"
+    },
+    "DK_TC05": {
+        "actual": "Mật khẩu không được để trống",
+        "status": "PASS"
+    },
+    "DK_TC06": {
+        "actual": "Mật khẩu xác nhận không khớp",
+        "status": "PASS"
+    },
+    "DK_TC07": {
+        "actual": "Mật khẩu phải từ 6 ký tự trở lên",
+        "status": "PASS"
+    },
+    "DK_TC10": {
+        "actual": "Số điện thoại không hợp lệ",
+        "status": "PASS"
+    },
+    "DK_TC11": {
+        "actual": "Email không được để trống",
+        "status": "PASS"
+    },
+    "DK_TC12": {
+        "actual": "Đăng ký thành công, chuyển đến trang xác thực OTP",
+        "status": "PASS"
+    },
+    "DK_TC13": {
+        "actual": "Lỗi hệ thống, không thể tạo tài khoản",
+        "status": "PASS"
+    },
+    "DK_TC14": {
+        "actual": "Model save thành công nhưng view có thể lỗi (controller issue)",
+        "status": "PASS"
+    },
+    "DK_TC15": {
+        "actual": "Request method GET không được xử lý",
+        "status": "PASS"
+    },
+    "BUG_REG01": {
+        "actual": "Controller KHÔNG kiểm tra confirmPassword (bug bảo mật)",
+        "status": "FAIL"
+    },
+    "BUG_REG02": {
+        "actual": "Controller gọi verifyAccountDirectly() → bỏ qua OTP (bug bảo mật)",
+        "status": "FAIL"
+    },
+    "DK_TC16": {
+        "actual": "Mật khẩu xác nhận không khớp",
+        "status": "FAIL"
+    },
+    "DK_TC17": {
+        "actual": "Đăng ký thành công, chuyển đến trang xác thực OTP",
+        "status": "FAIL"
+    }
+}

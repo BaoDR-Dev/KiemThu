@@ -1,0 +1,62 @@
+{
+  "testcases": {
+    "TC01": {
+      "email": "volegiabao04082004@gmail.com",
+      "password": "BaoBao@123",
+      "kq_mong_doi": "Đăng nhập thành công, redirect đến /product/home, session lưu account_id/email/role",
+      "expected": "PASS"
+    },
+    "TC02": {
+      "email": "admin@admin.com",
+      "password": "5555555",
+      "kq_mong_doi": "Đăng nhập thành công, redirect đến /admin/dashboard",
+      "expected": "PASS"
+    },
+    "TC03": {
+      "email": "user34234@gmail.com",
+      "password": "123456",
+      "kq_mong_doi": "Thông báo lỗi: \"Không tìm thấy tài khoản!\" Ở lại trang đăng nhập",
+      "expected": "FAIL"
+    },
+    "TC04": {
+      "email": "user@gmail.com",
+      "password": "123",
+      "kq_mong_doi": "Thông báo lỗi: \"Tài khoản của bạn đã bị vô hiệu hóa!\"",
+      "expected": "FAIL"
+    },
+    "TC05": {
+      "email": "nguyenvana1@example.com",
+      "password": "BaoBao@123",
+      "kq_mong_doi": "Thông báo lỗi: \"Tài khoản chưa được kích hoạt. Vui lòng kiểm tra email xác thực!\"",
+      "expected": "FAIL"
+    },
+    "TC06": {
+      "email": "tranthib@example.com",
+      "password": "123456",
+      "kq_mong_doi": "Thông báo lỗi: \"Mật khẩu không đúng!\" Ở lại trang đăng nhập",
+      "expected": "FAIL"
+    },
+    "TC07": {
+      "email": "",
+      "password": "",
+      "kq_mong_doi": "Thông báo lỗi: \"Vui lòng nhập đủ thông tin!\" Ở lại trang đăng nhập",
+      "expected": "FAIL"
+    },
+    "TC08": {
+      "email": "tranthib@example.com",
+      "password": "",
+      "kq_mong_doi": "Thông báo lỗi: \"Vui lòng nhập đủ thông tin!\" Ở lại trang đăng nhập",
+      "expected": "FAIL"
+    }
+  },
+  "seeds": {
+    "volegiabao04082004@gmail.com": {
+      "password": "BaoBao@123",
+      "role": "user"
+    },
+    "admin@admin.com": {
+      "password": "5555555",
+      "role": "admin"
+    }
+  }
+}
